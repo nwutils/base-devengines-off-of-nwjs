@@ -1,6 +1,6 @@
 {
   "name": "base-devengines-off-of-nwjs",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "main": "index.js",
   "type": "module",
   "bin": {
@@ -12,6 +12,8 @@
     "lint": "eslint index.js library.js tests",
     "fix": "npm run lint -- --fix",
     "test": "vitest run --pool=forks --coverage --testTimeout 120000",
+    "bump": "npx --yes -- @jsdevtools/version-bump-prompt@latest && npm i",
+    "outdated": "npx --yes -- check-outdated --columns package,current,wanted,latest --types major,minor,patch",
     "proto": "proto pin node latest --resolve --tool-native && proto pin npm latest --resolve --tool-native && git status"
   },
   "dependencies": {
