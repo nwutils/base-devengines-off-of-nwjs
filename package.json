@@ -3,7 +3,9 @@
   "version": "0.0.1",
   "main": "index.js",
   "type": "module",
-  "bin": "./index.js",
+  "bin": {
+    "base-devengines-off-of-nwjs": "index.js"
+  },
   "license": "MIT",
   "description": "Updates devEngines versions in package.json so Node match's what your NW.js version uses",
   "scripts": {
